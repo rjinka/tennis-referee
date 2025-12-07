@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tennis Referee</string>
+    <string name="status_in">IN</string>
+    <string name="status_out">OUT</string>
+    <string name="connect_camera">Connect Remote Camera</string>
+    <string name="connected_cameras">Connected Cameras: %d</string>
+    <string name="permission_required">Camera and Location permissions are required.</string>
+</resources>
